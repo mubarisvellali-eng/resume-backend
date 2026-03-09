@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# SQLite
+*.sqlite3
+
+# Frontend (as it has its own repo)
+my-app/
+
+# Miscellaneous
+.DS_Store
+*.log
+backend_error.txt
